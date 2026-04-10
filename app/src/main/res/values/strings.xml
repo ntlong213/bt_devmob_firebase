@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">CinemaHub</string>
+    <string name="login_title">Chao mung den CinemaHub</string>
+    <string name="login_subtitle">Dang nhap de dat ve phim online</string>
+    <string name="email">Email</string>
+    <string name="password">Mat khau</string>
+    <string name="btn_login">Dang nhap</string>
+    <string name="btn_register">Dang ky nhanh</string>
+    <string name="movie_list">Phim dang chieu</string>
+    <string name="my_tickets">Ve cua toi</string>
+    <string name="logout">Dang xuat</string>
+    <string name="book_ticket">Dat ve ngay</string>
+    <string name="select_showtime">Chon suat chieu</string>
+    <string name="quantity">So luong</string>
+    <string name="empty_tickets">Ban chua co ve nao. Hay dat ve dau tien!</string>
+    <string name="reminder_channel_name">Nhac gio chieu</string>
+    <string name="reminder_channel_desc">Thong bao nhac truoc gio chieu phim</string>
+    <string name="push_channel_name">Thong bao tu he thong</string>
+    <string name="push_channel_desc">Thong bao FCM tu Firebase</string>
+    <string name="notification_title">Sap den gio xem phim</string>
+    <string name="notification_content">%1$s tai %2$s bat dau sau it phut nua.</string>
+    <string name="price_format">%1$,d VND</string>
+    <string name="movie_meta">%1$s • %2$d phut • %.1f/10</string>
+</resources>
